@@ -1,0 +1,5 @@
+# Required libraries for this project 
+pyspark==3.4.1
+pandas==2.0.3
+openpyxl==3.1.2
+numpy<2.0.0

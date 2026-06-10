@@ -1,0 +1,7 @@
+# Ignore raw data and local output files
+data/
+output/
+venv/
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
